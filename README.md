@@ -1,13 +1,14 @@
-# Kasumi — AI-First HR Service
+# Kasumi — AI Back-Office Agent for Japanese SMEs
 
-Kasumi is an AI-first human resources service that automates and enhances HR workflows using large language models and AI agents.
+Kasumi is an AI agent that automates back-office operations (経理・請求書・労務) for Japanese small and medium-sized enterprises (中小企業・個人事業主), with distribution through 税理士 firms.
 
 ## Project Goals
 
-- Streamline HR operations (onboarding, offboarding, performance reviews, leave management) through AI automation
-- Provide an AI-powered assistant for employees to self-serve HR queries
-- Enable data-driven workforce insights for HR teams
-- Integrate with existing business tools (Slack, Google Workspace, payroll systems)
+- Automate the full invoice loop: receive via mail/LINE → OCR/classify → journal draft → human approval → 税理士 handoff
+- Reduce manual data entry burden introduced by インボイス制度 and 電子帳簿保存法 compliance
+- Integrate with incumbent accounting platforms (freee, Money Forward, Yayoi) via their APIs
+- Enforce a mandatory human-approval gate before any 税理士 handoff (税理士法 compliance)
+- Distribute via 税理士 firm partnerships to reach the long tail of SMEs and sole proprietors (個人事業主)
 
 ## Repositories
 
@@ -26,4 +27,4 @@ Planned: `kasumi.weyuco.com`
 
 ## Status
 
-🌱 Kickoff — defining scope and architecture.
+🌱 Re-scoped — defining goals and architecture for Japan SME back-office AI agent.
